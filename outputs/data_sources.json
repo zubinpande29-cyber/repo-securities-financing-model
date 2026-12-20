@@ -1,0 +1,58 @@
+[
+  {
+    "file": "data/treasury_2020.csv",
+    "label": "real: user-provided Treasury par yields",
+    "source_url": "https://home.treasury.gov/resource-center-data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2020",
+    "download_date": "Unknown: supplied on disk; no download performed",
+    "inspected_date": "2026-12-20",
+    "sha256": "edcf1c8be9622f3cd92eb7de1847aefc3977e2118e2ff9af67f46614a5c306a7"
+  },
+  {
+    "file": "data/treasury_2021.csv",
+    "label": "real: user-provided Treasury par yields",
+    "source_url": "https://home.treasury.gov/resource-center-data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2021",
+    "download_date": "Unknown: supplied on disk; no download performed",
+    "inspected_date": "2026-12-20",
+    "sha256": "1be57e49c63a99f6002431a1030c8fbe539b71066c3eaf14f9f58ddc34492cea"
+  },
+  {
+    "file": "data/treasury_2022.csv",
+    "label": "real: user-provided Treasury par yields",
+    "source_url": "https://home.treasury.gov/resource-center-data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2022",
+    "download_date": "Unknown: supplied on disk; no download performed",
+    "inspected_date": "2026-12-20",
+    "sha256": "c33cb2758e5e34c2c23b7ab759d18681091860f3f9e5960112859f64f31cd814"
+  },
+  {
+    "file": "data/treasury_2023.csv",
+    "label": "real: user-provided Treasury par yields",
+    "source_url": "https://home.treasury.gov/resource-center-data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2023",
+    "download_date": "Unknown: supplied on disk; no download performed",
+    "inspected_date": "2026-12-20",
+    "sha256": "edb7f3904e11dcaa502cdcc03ad9b1b16c893802d166ce9bc5fa1118251249d4"
+  },
+  {
+    "file": "data/treasury_2024.csv",
+    "label": "real: user-provided Treasury par yields",
+    "source_url": "https://home.treasury.gov/resource-center-data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2024",
+    "download_date": "Unknown: supplied on disk; no download performed",
+    "inspected_date": "2026-12-20",
+    "sha256": "6775840b76cd7fd41121f61d6f6c60184eca6b2ba49954ec7372c463cbeef34d"
+  },
+  {
+    "file": "data/treasury_2025.csv",
+    "label": "real: user-provided Treasury par yields",
+    "source_url": "https://home.treasury.gov/resource-center-data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2025",
+    "download_date": "Unknown: supplied on disk; no download performed",
+    "inspected_date": "2026-12-20",
+    "sha256": "cf2fa3da7f160384b63d2ead698532b1d76cd9f789ce4911e2304db85b14e6d5"
+  },
+  {
+    "file": "data/treasury_2026.csv",
+    "label": "real: user-provided Treasury par yields",
+    "source_url": "https://home.treasury.gov/resource-center-data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+    "download_date": "Unknown: supplied on disk; no download performed",
+    "inspected_date": "2026-12-20",
+    "sha256": "1de732657c48120e54627120736766f852f1ac9ad010a2832dbf082efe4c5121"
+  }
+]

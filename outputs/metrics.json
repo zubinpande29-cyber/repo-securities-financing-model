@@ -1,0 +1,19 @@
+{
+  "rate_date": "2026-12-18",
+  "treasury_one_month_proxy_pct": 4.31,
+  "real_observations": 1742,
+  "owned_collateral_usd": 150000000.0,
+  "repo_cash_usd": 141400000.0,
+  "reverse_cash_lent_usd": 70700000.0,
+  "reused_collateral_usd": 44500000.0,
+  "reuse_cash_usd": 41675000.0,
+  "net_cash_raised_usd": 112375000.0,
+  "annual_net_cost_usd": 5664445.5,
+  "contract_repo_interest_usd": 237499.5,
+  "weighted_repo_rate_pct": 4.716082036775106,
+  "price_only_cash_need_usd": 15116750.0,
+  "price_haircut_cash_need_usd": 20638250.0,
+  "combined_cash_need_usd": 45003762.5,
+  "overnight_incremental_annual_cost_usd": 1647675.0,
+  "full_recall_cash_gap_usd": 41675000.0
+}

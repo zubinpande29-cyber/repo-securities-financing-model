@@ -1,0 +1,41 @@
+scenario,trade_id,collateral,term,owned_margin_paydown,reuse_margin_paydown,overnight_rollover_gap,recall_cash_gap,gross_cash_need,incremental_annual_cost
+unchanged,R0_overnight,Treasury,overnight,0.0,0.0,0.0,0.0,0.0,0.0
+unchanged,R0_term,Treasury,term,0.0,0.0,0.0,0.0,0.0,0.0
+unchanged,R1_overnight,Agency MBS,overnight,0.0,0.0,0.0,0.0,0.0,0.0
+unchanged,R1_term,Agency MBS,term,0.0,0.0,0.0,0.0,0.0,0.0
+unchanged,R2_overnight,IG corporate,overnight,0.0,0.0,0.0,0.0,0.0,0.0
+unchanged,R2_term,IG corporate,term,0.0,0.0,0.0,0.0,0.0,0.0
+unchanged,R3_overnight,Equity,overnight,0.0,0.0,0.0,0.0,0.0,0.0
+unchanged,R3_term,Equity,term,0.0,0.0,0.0,0.0,0.0,0.0
+price_only,R0_overnight,Treasury,overnight,1058400.0,414720.0,0.0,0.0,1473120.0,0.0
+price_only,R0_term,Treasury,term,705600.0,276480.0,0.0,0.0,982080.0,0.0
+price_only,R1_overnight,Agency MBS,overnight,1824000.0,535680.0,0.0,0.0,2359680.0,0.0
+price_only,R1_term,Agency MBS,term,1216000.0,357120.00000000047,0.0,0.0,1573120.0000000005,0.0
+price_only,R2_overnight,IG corporate,overnight,1987200.0,388800.0,0.0,0.0,2376000.0,0.0
+price_only,R2_term,IG corporate,term,1324800.0,259200.0,0.0,0.0,1584000.0,0.0
+price_only,R3_overnight,Equity,overnight,2550000.0,311249.9999999999,0.0,0.0,2861250.0,0.0
+price_only,R3_term,Equity,term,1700000.0,207500.00000000012,0.0,0.0,1907500.0,0.0
+price_and_haircut,R0_overnight,Treasury,overnight,1407600.0,554400.0,0.0,0.0,1962000.0,0.0
+price_and_haircut,R0_term,Treasury,term,938400.0,369600.0,0.0,0.0,1308000.0,0.0
+price_and_haircut,R1_overnight,Agency MBS,overnight,2486400.0,734400.0,0.0,0.0,3220800.0,0.0
+price_and_haircut,R1_term,Agency MBS,term,1657600.0,489600.0,0.0,0.0,2147200.0,0.0
+price_and_haircut,R2_overnight,IG corporate,overnight,2779200.0,547200.0,0.0,0.0,3326400.0,0.0
+price_and_haircut,R2_term,IG corporate,term,1852800.0,364800.0,0.0,0.0,2217600.0,0.0
+price_and_haircut,R3_overnight,Equity,overnight,3450000.0,423750.0,0.0,0.0,3873750.0,0.0
+price_and_haircut,R3_term,Equity,term,2300000.0,282500.0000000001,0.0,0.0,2582500.0,0.0
+combined_liquidity,R0_overnight,Treasury,overnight,1407600.0,554400.0,11785500.0,0.0,13747500.0,736560.0
+combined_liquidity,R0_term,Treasury,term,938400.0,369600.0,0.0,0.0,1308000.0,0.0
+combined_liquidity,R1_overnight,Agency MBS,overnight,2486400.0,734400.0,6568800.0,0.0,9789600.0,442440.0
+combined_liquidity,R1_term,Agency MBS,term,1657600.0,489600.0,0.0,0.0,2147200.0,0.0
+combined_liquidity,R2_overnight,IG corporate,overnight,2779200.0,547200.0,4118400.0,0.0,7444800.0,297000.0
+combined_liquidity,R2_term,IG corporate,term,1852800.0,364800.0,0.0,0.0,2217600.0,0.0
+combined_liquidity,R3_overnight,Equity,overnight,3450000.0,423750.0,1892812.5,0.0,5766562.5,171675.0
+combined_liquidity,R3_term,Equity,term,2300000.0,282500.0000000001,0.0,0.0,2582500.0,0.0
+full_reuse_recall,R0_overnight,Treasury,overnight,0.0,0.0,0.0,13824000.0,13824000.0,0.0
+full_reuse_recall,R0_term,Treasury,term,0.0,0.0,0.0,9216000.0,9216000.0,0.0
+full_reuse_recall,R1_overnight,Agency MBS,overnight,0.0,0.0,0.0,6696000.0,6696000.0,0.0
+full_reuse_recall,R1_term,Agency MBS,term,0.0,0.0,0.0,4464000.0,4464000.0,0.0
+full_reuse_recall,R2_overnight,IG corporate,overnight,0.0,0.0,0.0,3240000.0,3240000.0,0.0
+full_reuse_recall,R2_term,IG corporate,term,0.0,0.0,0.0,2160000.0,2160000.0,0.0
+full_reuse_recall,R3_overnight,Equity,overnight,0.0,0.0,0.0,1245000.0,1245000.0,0.0
+full_reuse_recall,R3_term,Equity,term,0.0,0.0,0.0,830000.0000000001,830000.0000000001,0.0

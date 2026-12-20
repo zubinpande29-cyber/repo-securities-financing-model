@@ -1,0 +1,6 @@
+scenario,owned_margin_paydown,reuse_margin_paydown,overnight_rollover_gap,recall_cash_gap,gross_cash_need,incremental_annual_cost
+unchanged,0.0,0.0,0.0,0.0,0.0,0.0
+price_only,12366000.0,2750750.0000000005,0.0,0.0,15116750.0,0.0
+price_and_haircut,16872000.0,3766250.0,0.0,0.0,20638250.0,0.0
+combined_liquidity,16872000.0,3766250.0,24365512.5,0.0,45003762.5,1647675.0
+full_reuse_recall,0.0,0.0,0.0,41675000.0,41675000.0,0.0

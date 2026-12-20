@@ -1,0 +1,8 @@
+test_inventory_and_cash_identity (test_repo_model.MechanicsTests.test_inventory_and_cash_identity) ... ok
+test_margin_hand_calculation (test_repo_model.MechanicsTests.test_margin_hand_calculation) ... ok
+test_stress_boundaries_and_rollover (test_repo_model.MechanicsTests.test_stress_boundaries_and_rollover) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.018s
+
+OK
